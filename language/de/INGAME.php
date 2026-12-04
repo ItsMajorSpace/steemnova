@@ -1211,3 +1211,10 @@ $LNG['lo_continue']						= 'Klicken Sie hier, um nicht zu warten';
 
 // Translated into German by Jan . All rights reversed (C) 2011
 
+
+//----------------------------------------------------------------------------//
+// Planetview
+$LNG['pv_title']							= 'Planetenansicht';
+$LNG['pv_title_built']						= 'Planetenansicht: %s · Bebauung %d %%';
+$LNG['pv_tooltip']							= '%s (Stufe %d)';
+$LNG['pv_not_available']					= 'Die Planetenansicht ist für diesen Planeten nicht verfügbar.';

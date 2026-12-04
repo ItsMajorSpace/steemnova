@@ -1226,3 +1226,10 @@ $LNG['lo_notify']							= 'Will be redirected in <span id="seconds">5</span> sec
 $LNG['lo_continue']							= 'Click to continue.';
 
 //----------------------------------------------------------------------------//
+
+//----------------------------------------------------------------------------//
+// Planetview
+$LNG['pv_title']							= 'Planet view';
+$LNG['pv_title_built']						= 'Planet view: %s · Built-up %d %%';
+$LNG['pv_tooltip']							= '%s (Level %d)';
+$LNG['pv_not_available']					= 'The planet view is not available for this planet.';

@@ -1,0 +1,8 @@
+vendor/
+tests/vendor/
+tests/.phpunit.result.cache
+includes/config.php
+includes/ENABLE_INSTALL_TOOL
+cache/*
+!cache/.htaccess
+includes/error.log

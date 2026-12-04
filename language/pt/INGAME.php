@@ -1179,3 +1179,10 @@ $LNG['lo_continue']							= 'Clica aqui para não esperar';
 
 
 // Translated into Portuguese by QwataKayean . All rights reversed (C) 2012
+
+//----------------------------------------------------------------------------//
+// Planetview
+$LNG['pv_title']							= 'Planet view';
+$LNG['pv_title_built']						= 'Planet view: %s · Built-up %d %%';
+$LNG['pv_tooltip']							= '%s (Level %d)';
+$LNG['pv_not_available']					= 'The planet view is not available for this planet.';
